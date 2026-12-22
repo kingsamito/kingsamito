@@ -367,7 +367,7 @@
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript - 811 hrs 32 mins
+        TypeScript - 811 hrs 54 mins
       </text>
     </g>
   
@@ -416,7 +416,7 @@
     <g transform="translate(230, 100)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Git - 5 hrs 23 mins
+        Git - 5 hrs 24 mins
       </text>
     </g>
   
